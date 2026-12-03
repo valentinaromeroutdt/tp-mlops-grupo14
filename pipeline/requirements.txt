@@ -1,0 +1,5 @@
+# Dependencias del pipeline (además de Airflow).
+# En la EC2 instalarlas con el mismo archivo de constraints que Airflow.
+pandas
+boto3
+psycopg2-binary
